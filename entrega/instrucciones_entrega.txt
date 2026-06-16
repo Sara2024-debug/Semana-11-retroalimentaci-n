@@ -1,0 +1,11 @@
+INSTRUCCIONES DE ENTREGA
+
+1. Abre el proyecto en VS Code.
+2. Ejecuta `proyecto_a_revisar/index.html`.
+3. Ejecuta `proyecto_a_revisar/tests.html`.
+4. Guarda capturas en la carpeta `evidencias/`.
+5. Verifica que los documentos de `docs/` estén completos.
+6. Comprime la carpeta completa.
+7. Nombre sugerido del ZIP:
+   Semana11_QA_Retroalimentacion_SalgadoSara.zip
+8. Sube el ZIP a Moodle.
